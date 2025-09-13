@@ -1,0 +1,98 @@
+.container {
+
+    background-color: black;
+    color: white;
+}
+
+
+.netflix{
+
+    color: red;
+    font-size: 70px;
+}
+
+.button {
+
+    background-color: red;
+    font-size: 70px;
+   margin-left: 4100px;
+  
+}
+
+
+.text1 {
+margin-top: 500px;
+    font-size: 90px;
+    margin-left: 1500px;
+    
+}
+
+
+.start {
+
+    background-color: red;
+    font-size: 45px;
+    color: white;
+    margin-left: 1670px;
+  
+    
+}
+
+.pic {
+
+
+    height: 400px;
+    width: 350px;
+    border-radius: 20%;
+    
+    
+
+
+}
+
+.trend {
+
+
+    font-size: 45px;
+    color: white;
+}
+
+
+.cards {
+
+    height: 250px;
+    width: 200px;
+    border-radius: 15%;
+    background-color: rgb(57, 47, 96) ;
+}
+
+
+.email {
+
+    height: 200px;
+    width: 200px;
+}
+
+.text2 {
+
+margin-top: 100px;
+font-size: 80px;
+    margin-left: 1690px;
+
+
+}
+
+.text3 {
+
+margin-top: 3=0px;
+font-size: 60px;
+    margin-left: 1300px;
+
+
+}
+
+.language {
+
+    font-size: 70px;
+
+}
